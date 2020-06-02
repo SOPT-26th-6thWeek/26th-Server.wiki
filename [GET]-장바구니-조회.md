@@ -33,7 +33,7 @@
     "status": 204,
     "success": true,
     "message": "장바구니 조회 성공",
-    "data": [
+    "data":
         {
             "basicDelivery" : [
                 {
@@ -79,7 +79,6 @@
                 }
             ]
         }
-    ]
 }
 ```
 
