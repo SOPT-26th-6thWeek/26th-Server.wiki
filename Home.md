@@ -4,4 +4,8 @@ Welcome to the 26th-Server wiki!
 
 BASE URL : (목요일까지)
 
-+ [[GET] 장바구니 조회](https://github.com/SOPT-26th-6thWeek/26th-Server/wiki/[GET]-장바구니-조회)
+* 홈
+  * ..
+
+* 장바구니
+  * [[GET] 장바구니 조회](https://github.com/SOPT-26th-6thWeek/26th-Server/wiki/[GET]-장바구니-조회)
