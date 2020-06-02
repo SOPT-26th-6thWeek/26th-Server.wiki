@@ -43,7 +43,7 @@
                     "delivery_charge" : 0,
                     "savings" : 1500,
                     "option": [
-						"KS1934T/1",
+			"KS1934T/1",
                         "KS1934T/2",
                         "KS1934T/3"
                     ],
@@ -58,7 +58,7 @@
                     "delivery_charge" : 0,
                     "savings" : 300,
                     "option": [
-						"50 X 90 미네랄",
+			"50 X 90 미네랄",
                         "60 X 100 미네랄",
                         "70 X 120 미네랄"
                     ],
@@ -71,7 +71,7 @@
                     "delivery_charge" : 0,
                     "savings" : 8000,
                     "option": [
-						"ezb001(+208,100)",
+			"ezb001(+208,100)",
                         "ezb002(+228,100)",
                         "ezb003(+248,100)"
                     ],
