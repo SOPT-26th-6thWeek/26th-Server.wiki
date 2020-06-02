@@ -1,11 +1,6 @@
-### ㅤ
-
 | 메소드 | 경로                     | 설명              |
 | ------ | ------------------------ | ----------------- |
 | DELETE | /shoppingbag/:productIdx | 장바구니 상품삭제 |
-
-
-### ㅤ
 
 ## Request Query
 
@@ -13,22 +8,17 @@
 | ---------- | ------------------ | ---- | -------- |
 | productIdx | 삭제할 상품 인덱스 | Int  | NOT-NULL |
 
-
-#### ㅤ
-
 ## Response
 
 ### < Success >
 
 ```json
 {
-    "status": 20-,
+    "status": 200,
     "success": true,
     "message": "상품 삭제 성공"
 }
-```
-
-#### ㅤ
+```ㅤ
 
 ### < Fail >
 
