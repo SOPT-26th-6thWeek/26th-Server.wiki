@@ -1,12 +1,15 @@
 | 메소드 | 경로                     | 설명              |
 | ------ | ------------------------ | ----------------- |
-| DELETE | /shoppingbag/:productIdx | 장바구니 상품삭제 |
+| DELETE | /shoppingbag/:productIdx | 장바구니 상품삭제 |ㅤ
 
 ## Request Query
 
 | Key        | 설명               | 타입 | 비고     |
 | ---------- | ------------------ | ---- | -------- |
 | productIdx | 삭제할 상품 인덱스 | Int  | NOT-NULL |
+
+
+#### ㅤ
 
 ## Response
 
@@ -18,7 +21,9 @@
     "success": true,
     "message": "상품 삭제 성공"
 }
-```ㅤ
+```
+
+#### ㅤ
 
 ### < Fail >
 
