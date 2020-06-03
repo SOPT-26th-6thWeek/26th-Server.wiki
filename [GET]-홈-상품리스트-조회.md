@@ -17,7 +17,7 @@
               "content" : "내용",
               "like" : 1,
               "image" : "https://user-images.githubusercontent.com/61861809/83473063-ad391a00-a4c3-11ea-9187-cb3d5fd1c1d8.png",
-        	  "subProduct" : [
+              "subProduct" : [
                   {
                       "d_name" : "옵션1 가구이름",
                       "d_price" : 23000,
