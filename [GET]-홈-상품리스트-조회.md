@@ -11,7 +11,7 @@
     "status": 204,
     "success": true,
     "message": "상품리스트 조회 성공",
-    "data": 
+    "data": [
     {
               "name" : "가구이름", 
               "content" : "내용",
@@ -32,6 +32,7 @@
                   }
               ]           
     }
+    ]
 }
 ```
 
