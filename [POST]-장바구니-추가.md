@@ -11,12 +11,12 @@
 ```json
 {
   "uid": "iOS",
-  "product_idx": 2
+  "productIdx": 2
 }
 ```
 
 * uid : 사용자 아이디
-* product_idx : 추가하려는 제품의 번호
+* productIdx : 추가하려는 제품의 번호
 
 
 #### ㅤ
