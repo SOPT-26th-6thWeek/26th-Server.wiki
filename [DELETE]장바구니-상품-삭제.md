@@ -2,12 +2,14 @@
 | ------ | ------------------------ | ----------------- |
 | DELETE | /shoppingbag/:product_idx | 장바구니 상품삭제 |ㅤ
 
+
+###
+
 ## Request Query
 
 | Key        | 설명               | 타입 | 비고     |
 | ---------- | ------------------ | ---- | -------- |
-| product_idx | 삭제할 상품 인덱스 | Int  | NOT-NULL |
-ㅤ
+| product_idx | 삭제할 상품 인덱스 | Int  | NOT-NULL |ㅤ
 
 ## Response
 
@@ -20,7 +22,6 @@
     "message": "상품 삭제 성공"
 }
 ```
-
 #### ㅤ
 
 ### < Fail >
