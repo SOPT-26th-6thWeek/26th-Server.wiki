@@ -8,7 +8,7 @@
 
 | key  | 설명    | 타입   | 비고     |
 | ---- | ------- | ------ | -------- |
-| uid  | 유저 id | String | NOT-NULL, 'iOS'로 사용 |
+| uid  | 유저 id | String | NOT-NULL |
 
 
 
