@@ -2,7 +2,7 @@ Welcome to the 26th-Server wiki!
 
 **API 명세서**  
 
-BASE URL : (목요일까지)
+BASE URL : 3.34.108.202:3000
 
 * 홈
   * [[GET] 배너 조회](https://github.com/SOPT-26th-6thWeek/26th-Server/wiki/%5BGET%5D-%EB%B0%B0%EB%84%88-%EC%A1%B0%ED%9A%8C)
