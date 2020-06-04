@@ -10,4 +10,5 @@ BASE URL : 3.34.108.202:3000
 
 * 장바구니
   * [[GET] 장바구니 조회](https://github.com/SOPT-26th-6thWeek/26th-Server/wiki/[GET]-장바구니-조회)
+  * [[POST] 장바구니 추가](https://github.com/SOPT-26th-6thWeek/26th-Server/wiki/%5BPOST%5D-%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%B6%94%EA%B0%80)
   * [[DELETE] 장바구니 상품 삭제](https://github.com/SOPT-26th-6thWeek/26th-Server/wiki/%5BDELETE%5D%EC%9E%A5%EB%B0%94%EA%B5%AC%EB%8B%88-%EC%83%81%ED%92%88-%EC%82%AD%EC%A0%9C)
