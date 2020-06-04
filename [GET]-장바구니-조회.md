@@ -8,7 +8,7 @@
 
 | key  | 설명    | 타입   | 비고     |
 | ---- | ------- | ------ | -------- |
-| uid  | 유저 id | String | NOT-NULL |
+| uid  | 유저 id | String | NOT-NULL, 'iOS'로 사용 |
 
 
 
@@ -16,8 +16,8 @@
 
 | key                | 설명           | 타입   | 비고                   |
 | ------------------ | -------------- | ------ | ---------------------- |
-| basicDelivery      | 기본배송       |        |                        |
-| individualDelivery | 개별배송       |        |                        |
+| basicDelivery      | 기본배송       |        | 배열                    |
+| individualDelivery | 개별배송       |        | 배열                    |
 | productIdx         | 상품인덱스     | Int    | NOT-NULL               |
 | image              | 상품이미지 Url | String | NOT-NULL               |
 | name               | 상품명         | String | NOT-NULL               |
