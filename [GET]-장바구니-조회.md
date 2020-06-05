@@ -30,7 +30,7 @@
 
 ```json
 {
-    "status": 204,
+    "status": 200,
     "success": true,
     "message": "장바구니 조회 성공",
     "data":
