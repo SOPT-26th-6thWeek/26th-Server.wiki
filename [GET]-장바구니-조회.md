@@ -42,12 +42,12 @@
                     "name" : "클리어런스 마켓비",
                     "delivery_charge" : 0,
                     "savings" : 1500,
+                    "price" : 19900,
                     "option": [
 			"KS1934T/1",
                         "KS1934T/2",
                         "KS1934T/3"
-                    ],
-                    "price" : 19900
+                    ]
                 }	
             ],
             "individualDelivery":[
@@ -57,12 +57,12 @@
                     "name" : "마켓비 NASRI 러그 시리즈",
                     "delivery_charge" : 0,
                     "savings" : 300,
+                    "price" : 11900,
                     "option": [
 			"50 X 90 미네랄",
                         "60 X 100 미네랄",
                         "70 X 120 미네랄"
-                    ],
-                    "price" : 11900
+                    ]
                 },
                 {
                     "productIdx" : 2,
@@ -70,12 +70,12 @@
                     "name" : "EZBO HERO 캐비넷 시리즈",
                     "delivery_charge" : 0,
                     "savings" : 8000,
+                    "price" : 269000,
                     "option": [
 			"ezb001(+208,100)",
                         "ezb002(+228,100)",
                         "ezb003(+248,100)"
-                    ],
-                    "price" : 269000
+                    ]
                 }
             ]
         }
