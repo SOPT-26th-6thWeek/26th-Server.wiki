@@ -23,8 +23,9 @@
 | name               | 상품명         | String | NOT-NULL               |
 | delivery_charge    | 배송비         | Int    | 무료배송(=0), NOT-NULL |
 | savings            | 적립금         | Int    | NOT-NULL               |
-| option             | 옵션           | String | NOT-NULL               |
+| quantity           | 수량           | Int    | NOT-NULL               |
 | price              | 가격           | Int    | NOT-NULL               |
+| option             | 옵션           | String | NOT-NULL               |
 
 ### < Success >
 
@@ -43,6 +44,7 @@
                     "delivery_charge" : 0,
                     "savings" : 1500,
                     "price" : 19900,
+                    "quantity" : 2,
                     "option": [
 			"KS1934T/1",
                         "KS1934T/2",
@@ -58,6 +60,7 @@
                     "delivery_charge" : 0,
                     "savings" : 300,
                     "price" : 11900,
+                    "quantity" : 1,
                     "option": [
 			"50 X 90 미네랄",
                         "60 X 100 미네랄",
@@ -71,6 +74,7 @@
                     "delivery_charge" : 0,
                     "savings" : 8000,
                     "price" : 269000,
+                    "quantity" : 3,
                     "option": [
 			"ezb001(+208,100)",
                         "ezb002(+228,100)",
