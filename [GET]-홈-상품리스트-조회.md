@@ -1,6 +1,12 @@
 | 메소드 | 경로               | 설명     |
 | ------ | ------------------ | -------- |
-| GET    | /home | default 가구나오게|
+| GET    | /home/:category | 해당 카테고리 상품리스트 조회|
+
+## Request Query
+
+| key  | 설명    | 타입   | 비고     |
+| ---- | ------- | ------ | -------- |
+| category| 조회 카테고리 | String | NOT-NULL, "furniture" 사용하세요~ |
 
 ## Response
 
